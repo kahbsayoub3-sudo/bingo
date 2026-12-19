@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-50: #eff6f2;
+  --color-brand-100: #d8ebe1;
+  --color-brand-200: #b2d6c3;
+  --color-brand-500: #1e4d35;
+  --color-brand-600: #183e2b;
+  --color-brand-700: #123021;
+  --color-brand-800: #0d2318;
+
+  --color-brass-300: #e9d1a0;
+  --color-brass-400: #d8b572;
+  --color-brass-500: #c39b52;
+
+  --animate-breathe: breathe 3.4s ease-in-out infinite;
+
+  @keyframes breathe {
+    0%,
+    100% {
+      transform: scale(1);
+      opacity: 1;
+    }
+    50% {
+      transform: scale(1.045);
+      opacity: 0.92;
+    }
+  }
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #f4f1ea;
+    color: #16201a;
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+.font-serif-editorial {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+.bg-bookshop-paper {
+  background-color: #f4f1ea;
+  background-image:
+    radial-gradient(ellipse 80% 45% at 50% 0%, rgba(30, 77, 53, 0.08) 0%, rgba(244, 241, 234, 0) 68%),
+    radial-gradient(ellipse 65% 40% at 85% 95%, rgba(195, 155, 82, 0.09) 0%, rgba(244, 241, 234, 0) 65%),
+    radial-gradient(rgba(22, 48, 33, 0.055) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 26px 26px;
+}
+
+.gift-card-surface {
+  background-image:
+    linear-gradient(128deg, rgba(255, 255, 255, 0.14) 0%, rgba(255, 255, 255, 0.03) 36%, rgba(0, 0, 0, 0) 52%, rgba(233, 209, 160, 0.09) 100%),
+    radial-gradient(circle at 20% 15%, rgba(56, 118, 84, 0.55) 0%, rgba(20, 54, 37, 0) 60%),
+    linear-gradient(145deg, #21553b 0%, #173d2a 52%, #0f291c 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-breathe {
+    animation: none;
+  }
+}
